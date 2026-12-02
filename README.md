@@ -1,30 +1,20 @@
 <div align="center">
 
-<!-- ===== Animated typing headline ===== -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3200&pause=1100&color=B91C1C&center=true&vCenter=true&width=820&height=45&lines=I+dissect+systems+to+understand+them.;Reverse+Engineering+%7C+Security+Research;Building+secure+software+from+the+ground+up.;Welcome+to+my+workspace." alt="Breaking the surface, reverse engineering the unknown" />
+<a href="https://github.com/thelistener29"><img src="./cards/hero.svg" width="100%" alt="thelistener29 — Cybersecurity Engineer, Reverse Engineering, Secure Software Development" /></a>
+
+<a href="https://github.com/thelistener29"><img src="./cards/heatmap.svg" width="100%" alt="Contribution activity heatmap in crimson" /></a>
+
+<a href="https://github.com/thelistener29?tab=overview"><img src="./cards/activity.svg" width="100%" alt="Monthly contribution velocity and coding streak statistics" /></a>
 
 <br />
 
-<!-- ===== Profile header ===== -->
-<img src="https://github.com/thelistener29.png?size=140" width="130" height="130" alt="thelistener29 avatar" style="border-radius:50%" />
+<a href="https://github.com/thelistener29?tab=repositories"><img src="./cards/reverse.svg" width="32.5%" alt="Reverse engineering" /></a>
+<a href="https://github.com/thelistener29/thelistener29"><img src="./cards/secure.svg" width="32.5%" alt="Secure software development" /></a>
+<a href="https://github.com/thelistener29?tab=overview"><img src="./cards/research.svg" width="32.5%" alt="Security research" /></a>
 
-# thelistener29
+<br />
 
-### Cybersecurity Engineer · Reverse Engineering · Secure Software Development
-
-<p>
-  <img src="https://img.shields.io/badge/Cybersecurity-0D1117?style=for-the-badge&logo=shield&logoColor=B91C1C" alt="Cybersecurity" />
-  <img src="https://img.shields.io/badge/Ethical%20Hacking-1A1A1A?style=for-the-badge&logo=hackthebox&logoColor=E8E8E8" alt="Ethical Hacking" />
-  <img src="https://img.shields.io/badge/Reverse%20Engineering-1A1A1A?style=for-the-badge&logo=ida&logoColor=E8E8E8" alt="Reverse Engineering" />
-  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=B91C1C" alt="Linux" />
-</p>
-
-Explore systems beyond their intended boundaries — analyzing vulnerabilities, reverse engineering complex software, and building meaningful, secure technology.
-
-<p>
-  <a href="https://github.com/thelistener29"><img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=E8E8E8" alt="GitHub Profile" /></a>
-  <a href="https://github.com/thelistener29?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0D1117?style=for-the-badge&logo=github&logoColor=E8E8E8" alt="Repositories" /></a>
-</p>
+<a href="https://github.com/thelistener29/thelistener29"><img src="./cards/repo.svg" width="100%" alt="Featured repository: thelistener29/thelistener29" /></a>
 
 </div>
 
@@ -47,71 +37,36 @@ I'm a cybersecurity-focused developer working at the intersection of software an
 
 ---
 
-<div align="center">
-
 ## Technical Arsenal
 
-<!-- Animated skill progress bars (SMIL animation) -->
-<img src="https://raw.githubusercontent.com/thelistener29/thelistener29/main/assets/skills-animated.svg" width="640" alt="Animated skill proficiency bars" />
-
-<br /><br />
-
-<!-- Skill icon row -->
-<img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,bash,powershell,linux,git&theme=dark" alt="Programming languages and tools" />
-
-</div>
+- **Languages:** Python, C / C++, JavaScript, TypeScript, Bash, PowerShell
+- **Domains:** Reverse engineering, vulnerability analysis, ethical hacking, networking
+- **Platforms:** Linux, Git, Windows internals
 
 ---
-
-<div align="center">
-
-## GitHub at a Glance
-
-<!-- Animated contribution snake (generated daily by GitHub Actions) -->
-<img src="https://raw.githubusercontent.com/thelistener29/thelistener29/main/output/github-contribution-grid-snake.svg" alt="GitHub contribution activity snake animation" />
-
-<br />
-
-<img src="https://github-readme-stats.vercel.app/api?username=thelistener29&show_icons=true&theme=tokyonight&hide_border=true&title_color=B91C1C&icon_color=B91C1C&text_color=C9D1D9&bg_color=0D1117&include_all_commits=true&count_private=true" width="440" alt="GitHub statistics" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=thelistener29&theme=tokyonight&hide_border=true&ring=B91C1C&fire=B91C1C&currStreakNum=E8E8E8&sideNums=C9D1D9&currStreakLabel=B91C1C&sideLabels=C9D1D9&background=0D1117" width="440" alt="Coding streak statistics" />
-
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=thelistener29&style=for-the-badge&color=B91C1C&label=PROFILE%20VIEWS" alt="Profile views" />
-
-</div>
-
----
-
-## Featured Projects
-
-> A curated selection of public work — depth over quantity.
-
-| Project | Description | Link |
-| --- | --- | --- |
-| **thelistener29** | Profile repository and source of this README. | [View Repo](https://github.com/thelistener29/thelistener29) |
-
-_More work is in progress. Browse all public repositories: [github.com/thelistener29?tab=repositories](https://github.com/thelistener29?tab=repositories)_
-
----
-
-<div align="center">
 
 ## Let's Connect
 
 | Platform | Handle |
 | --- | --- |
 | **GitHub** | [@thelistener29](https://github.com/thelistener29) |
+| **Repositories** | [github.com/thelistener29?tab=repositories](https://github.com/thelistener29?tab=repositories) |
 
 For security research collaboration, responsible disclosure, or interesting problems — reach out via GitHub.
 
-<br />
+<div align="center">
 
-<p><i>Every system has a vulnerability. Mine has five letters.</i></p>
+<sub>Every system has a vulnerability. Mine has five letters.<br />
+Curiosity is the exploit. Understanding is the privilege.</sub>
 
-<p><b>Curiosity is the exploit. Understanding is the privilege.</b></p>
-
-<p>— thelistener29</p>
+<sub>— thelistener29</sub>
 
 </div>
+
+<!--
+  These cards are generated by scripts/render_readme_cards.py.
+  A scheduled GitHub Action refreshes scripts/data/contributions.json daily,
+  re-renders every SVG in cards/, and commits the result.
+  Use STATIC=1 python3 scripts/render_readme_cards.py to render the final frame
+  for screenshots before pushing.
+-->
